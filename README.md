@@ -1,6 +1,8 @@
+<div align="center"> 
+    
 # Hierarchical Filtering and Refinement Classification for Few-Shot Class-Incremental Learning
 Li-Jun Zhao, Zhen-Duo Chen, Xin Luo, and Xin-Shun Xu
-
+   
 </div>
 
 ```bibtex
