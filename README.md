@@ -7,6 +7,14 @@ Li-Jun Zhao, Zhen-Duo Chen, Xin Luo, and Xin-Shun Xu
 
 ```bibtex
 @article{
+zhao2026hierarchical,
+title={Hierarchical Filtering and Refinement Classification for Few-Shot Class-Incremental Learning},
+author={Li-Jun Zhao and Zhen-Duo Chen and Xin Luo and Xin-Shun Xu},
+journal={Transactions on Machine Learning Research},
+issn={2835-8856},
+year={2026},
+url={https://openreview.net/forum?id=7MXra1JSh8},
+note={J2C Certification}
 }
 ```
 
