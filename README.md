@@ -1,9 +1,16 @@
-<div align="center"> 
-    
+<div align="center">
+
 # Hierarchical Filtering and Refinement Classification for Few-Shot Class-Incremental Learning
+
 Li-Jun Zhao, Zhen-Duo Chen, Xin Luo, and Xin-Shun Xu
-   
+
+**TMLR 2026**
+
+[![Paper](https://img.shields.io/badge/Paper-2F6FEB?style=for-the-badge&logo=readthedocs&logoColor=white)](https://openreview.net/forum?id=7MXra1JSh8)
+
 </div>
+
+## 📚 Citation
 
 ```bibtex
 @article{
@@ -18,11 +25,12 @@ note={J2C Certification}
 }
 ```
 
-## Requirements
+## 🛠️ Requirements
+
 - [PyTorch >= version 1.1](https://pytorch.org)
 - tqdm
 
-## Data Preparation
+## 📦 Data Preparation
 
 We provide the source code on three benchmark datasets, i.e., CUB200, miniImageNet, and CIFAR100. 
 
@@ -32,11 +40,12 @@ For miniImagenet and CUB200, you can download from [here](https://drive.google.c
     
     $ tar -xvf miniimagenet.tar 
     $ tar -xvzf CUB_200_2011.tgz
-## Scripts
+## 🚀 Training and Evaluation
+
 Running the following shell scripts to train and evaluate the model with hyperparameters matching our paper.
 
 
-### Base training
+### 🔥 Base Training
 
 **mini_imagenet**: `run_base_miniImageNet.sh`
 
@@ -45,7 +54,7 @@ Running the following shell scripts to train and evaluate the model with hyperpa
 **cub200**: `run_base_CUB200.sh`
 
 
-### Inference 
+### 🔍 Inference
 
 **mini_imagenet**: `run_inc_prototype_miniImageNet.sh`
 
@@ -54,7 +63,8 @@ Running the following shell scripts to train and evaluate the model with hyperpa
 **cub200**: `run_inc_prototype_CUB200.sh`
 
 
-## Acknowledgment
+## 🙏 Acknowledgment
+
 Our project references the codes in the following repos.
 
 - [CEC](https://github.com/icoz69/CEC-CVPR2021)
