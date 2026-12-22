@@ -6,7 +6,7 @@ Li-Jun Zhao, Zhen-Duo Chen, Xin Luo, and Xin-Shun Xu
 
 **TMLR 2026**
 
-[![Paper](https://img.shields.io/badge/Paper-2F6FEB?style=for-the-badge&logo=readthedocs&logoColor=white)](https://openreview.net/forum?id=7MXra1JSh8)
+[![Paper](https://img.shields.io/badge/Paper-TMLR%202026-B31B1B)](https://openreview.net/forum?id=7MXra1JSh8)
 
 </div>
 
